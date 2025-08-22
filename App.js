@@ -1,10 +1,14 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
 
 export default function App() {
   const [text, setText] = useState("Aku Cinta Indonesia");
   // const text = "Aku Cinta Indonesia";
+
+  useEffect(() => {
+    
+  }, [text]);
 
   return (
     <View style={styles.layar}>
